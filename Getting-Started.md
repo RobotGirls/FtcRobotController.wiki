@@ -31,10 +31,10 @@
   * GitHub will send you an activation email (to the email you supplied earlier) with a link to activate the account.  Just click the URL link in the email that you receive
   * Congratulations! You should have successfully created your GitHub account!
 
-# How to Clone Team Software
+# How to Setup SSH Keys
 ## Windows Users
 Windows users will need to download git for windows prior to setting up ssh keys and cloning team software.
-Download and install git bash [Download](https://gitforwindows.org/)
+Download and install Git Bash [Download](https://gitforwindows.org/)
 Note: The default settings for the installation are fine and should not be changed.
 ### How to Setup SSH keys
 1. Open Git Bash
@@ -72,14 +72,21 @@ Body: copy/paste contents of `/c/Users/<username>/.ssh/id_rsa.pub`
 ~~~
 Additional documentation for [generating ssh keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
 
-
-* Make FIRST directory
-  * mkdir ~/Desktop/FIRST
-* Change to the FIRST directory
+# How to Clone Team Software
+1. Open Terminal or Git Bash
+2. Make FIRST directory
+~~~
+mkdir ~/Desktop/FIRST
+~~~
+3. Change to the FIRST directory
+~~~
   * cd ~/Desktop/FIRST
-* Download team software
-  * git clone git@github.com:RobotGirls/FtcRobotController.git
-  * git clone git@github.com:RobotGirls/terkel.git
-  * git@github.com:RobotGirls/FTC-Team-25.git
+~~~
+4. Clone team software
+~~~
+git clone git@github.com:RobotGirls/FtcRobotController.git
+git clone git@github.com:RobotGirls/terkel.git
+git@github.com:RobotGirls/FTC-Team-25.git
+~~~
   * If you get the following message: "xcode-select: note: no developer tools were found at '/Applications/Xcode.app', requesting install."
   * Then either install xcode or download newer version of Git.
