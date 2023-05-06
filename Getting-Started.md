@@ -74,16 +74,17 @@ Body: copy/paste contents of `/c/Users/<username>/.ssh/id_rsa.pub`
 Additional documentation for [generating ssh keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
 
 # How to Clone Team Software
-1. Open Terminal or Git Bash
-2. Make FIRST directory
+The `git clone` command is used to create a copy of a specific repository or branch within a repository. We use the `git clone` command to obtain a development copy of our FTC team code.
+1. Open Terminal or Git Bash.
+2. Make FIRST directory.
 ~~~
 $ mkdir ~/Desktop/FIRST
 ~~~
-3. Change to the FIRST directory
+3. Change to the FIRST directory.
 ~~~
 $ cd ~/Desktop/FIRST
 ~~~
-4. Clone team software
+4. Clone team software.
 ~~~
 $ git clone git@github.com:RobotGirls/FtcRobotController.git
 $ git clone git@github.com:RobotGirls/terkel.git
@@ -97,5 +98,21 @@ If you are on Team 5218 run the following:
 $ git clone git@github.com:RobotGirls/FTC-Team-5218.git
 ~~~
 
-  * If you get the following message: "xcode-select: note: no developer tools were found at '/Applications/Xcode.app', requesting install."
-  * Then either install xcode or download newer version of Git.
+# How to Configure Initial Software
+Upon a fresh clone of the `FtcRobotController`, `terkel`, and `FTC-Team` code you'll likely need to checkout a specific branch. We use the `git checkout` command to switch to an existing branch.
+1. Open Terminal or Git Bash.
+2. Change to the FIRST directory.
+~~~
+$ cd ~/Desktop/FIRST
+~~~
+3. Checkout specific branches depending on your team number
+For Team 25:
+~~~
+$ cd FtcRobotController/
+$ git checkout master-25
+~~~
+For Team 5218:
+~~~
+$ cd FtcRobotController/
+$ git checkout master-5218
+~~~
