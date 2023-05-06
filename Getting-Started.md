@@ -5,8 +5,6 @@
      * Click the Download button, then click the "I have read terms and conditions..." and click Download.
      * Once downloaded, open the executable and follow the install prompts.
      * Once you reach the license prompt, be sure to select the agree button.
-* Alternatively, watch the following video and follow the additional instructions listed below:
-  * [FTC Tutorials: Android Studio Setup and Installation](https://youtu.be/uTjYo9w0TaY)
 
 # How to Update Android Studios
   * Bring up Android Studios
