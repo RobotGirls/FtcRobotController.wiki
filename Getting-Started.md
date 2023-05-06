@@ -115,3 +115,11 @@ For Team 5218:
 $ cd FtcRobotController/
 $ git checkout master-5218
 ~~~
+
+# Open Project in Android Studio
+1. Open Android Studio
+2. Click on Open Existing Project
+3. Navigate to `FtcRobotController` located in your `FIRST` directory and select Open.
+4. Wait for the gradle sync to complete
+5. Voila! You are done!
+
