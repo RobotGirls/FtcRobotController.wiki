@@ -35,6 +35,7 @@
 ## Windows Users
 Windows users will need to download git for windows prior to setting up ssh keys and cloning team software.
 Download and install Git Bash [Download](https://gitforwindows.org/)
+
 Note: The default settings for the installation are fine and should not be changed.
 ### How to Setup SSH keys
 1. Open Git Bash
