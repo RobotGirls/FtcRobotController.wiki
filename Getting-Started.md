@@ -76,17 +76,17 @@ Additional documentation for [generating ssh keys](https://docs.github.com/en/au
 1. Open Terminal or Git Bash
 2. Make FIRST directory
 ~~~
-mkdir ~/Desktop/FIRST
+$ mkdir ~/Desktop/FIRST
 ~~~
 3. Change to the FIRST directory
 ~~~
-  * cd ~/Desktop/FIRST
+$ cd ~/Desktop/FIRST
 ~~~
 4. Clone team software
 ~~~
-git clone git@github.com:RobotGirls/FtcRobotController.git
-git clone git@github.com:RobotGirls/terkel.git
-git clone git@github.com:RobotGirls/FTC-Team-25.git
+$ git clone git@github.com:RobotGirls/FtcRobotController.git
+$ git clone git@github.com:RobotGirls/terkel.git
+$ git clone git@github.com:RobotGirls/FTC-Team-25.git
 ~~~
   * If you get the following message: "xcode-select: note: no developer tools were found at '/Applications/Xcode.app', requesting install."
   * Then either install xcode or download newer version of Git.
