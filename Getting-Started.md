@@ -74,7 +74,7 @@ Body: copy/paste contents of `/c/Users/<username>/.ssh/id_rsa.pub`
 Additional documentation for [generating ssh keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
 
 # How to Clone Team Software
-The `git clone` command is used to create a copy of a specific repository or branch within a repository. We use the `git clone` command to obtain a development copy of our FTC team code.
+We use the `git clone` command to obtain a development copy of our FTC team code.
 1. Open Terminal or Git Bash.
 2. Make FIRST directory.
 ~~~
