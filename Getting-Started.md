@@ -49,16 +49,29 @@ $ ssh-keygen -t ed25519 -C "your_email@example.com"
 ~~~
 Title: SSH Key
 Key Type: Authentication Key
-Body: copy/paste contents of `/c/Users/<username>/.ssh/id_rsa.pub`
+Body: copy/paste contents of `/c/Users/<username>/.ssh/id_ed25519.pub`
 ~~~
 Additional documentation for [generating ssh keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
 
 ## Mac Users
 Mac users can use the pre-installed terminal application
+### How to Setup SSH keys
+1. Open Terminal.
+2. Paste the text below, substituting in your GitHub email address.
+~~~
+$ ssh-keygen -t ed25519 -C "your_email@example.com"
+~~~
+3. Press enter 3 times.
+4. Copy contents of `/Users/<username>/.ssh/id_rsa.pub`
+5. Go to GitHub Settings->SSH and GPG Keys
+6. Click on green "New SSH Key" button and fill out using the following:
+~~~
+Title: SSH Key
+Key Type: Authentication Key
+Body: copy/paste contents of `/c/Users/<username>/.ssh/id_rsa.pub`
+~~~
+Additional documentation for [generating ssh keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
 
-
-Setup ssh keys
-https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent?platform=windows
 
 * Make FIRST directory
   * mkdir ~/Desktop/FIRST
