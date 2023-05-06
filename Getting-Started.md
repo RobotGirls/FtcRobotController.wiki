@@ -2,11 +2,11 @@
 # How to Install Android Studio
 * Get the official Integrated Development Environment (IDE) for Android app development.
   * [FTC Android Studio Download](https://developer.android.com/studio)
-     * Click the Download button, then click the "I have read terms and conditions..." and click Download button.
-     * Then click on the downloaded file and drag it to applications.
+     * Click the Download button, then click the "I have read terms and conditions..." and click Download.
+     * Once downloaded, open the executable and follow the install prompts.
+     * Once you reach the license prompt, be sure to select the agree button.
 * Alternatively, watch the following video and follow the additional instructions listed below:
   * [FTC Tutorials: Android Studio Setup and Installation](https://youtu.be/uTjYo9w0TaY)
-  * On the Android Studio launch window, click on Configure->Settings in the bottom right corner. Then go to the "Build, Execution, Deployment" on the left panel of the Settings window and click on the "Instant Run" on the left panel. Then uncheck the "Enable Instant Run..." check box to disable "Instant Run".
 
 # How to Update Android Studios
   * Bring up Android Studios
