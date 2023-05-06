@@ -86,7 +86,7 @@ mkdir ~/Desktop/FIRST
 ~~~
 git clone git@github.com:RobotGirls/FtcRobotController.git
 git clone git@github.com:RobotGirls/terkel.git
-git@github.com:RobotGirls/FTC-Team-25.git
+git clone git@github.com:RobotGirls/FTC-Team-25.git
 ~~~
   * If you get the following message: "xcode-select: note: no developer tools were found at '/Applications/Xcode.app', requesting install."
   * Then either install xcode or download newer version of Git.
