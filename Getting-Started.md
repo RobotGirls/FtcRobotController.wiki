@@ -1,7 +1,7 @@
 
 # How to Install JDK and Android Studio
 * Get the official Integrated Development Environment (IDE) for Android app development.
-  * [FTC Android Studio Download](hhttps://developer.android.com/studio)
+  * [FTC Android Studio Download](https://developer.android.com/studio)
 * Alternatively, watch the following video and follow the additional instructions listed below:
   * [FTC Tutorials: Android Studio Setup and Installation](https://youtu.be/uTjYo9w0TaY)
      * The Android Studio Install and Setup Guy talks too fast, so turn on closed-captioning (CC) and use the settings to change the speed to 0.75 or 0.5, so the guy talks slower
