@@ -41,6 +41,8 @@
 ## Windows Users
 Download [git bash](https://gitforwindows.org/)
 
+## Mac Users
+Mac users can just use the terminal application
 * Make FIRST directory
   * mkdir ~/Desktop/FIRST
 * Change to the FIRST directory
