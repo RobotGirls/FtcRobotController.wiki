@@ -36,7 +36,11 @@
   * Then press the Submit button
   * GitHub will send you an activation email (to the email you supplied earlier) with a ink to activate the account.  Just click the URL link in the email that you receive
   * Congratulations! You should have successfully created your GitHub account!
-# Clone Team Software
+
+# Clone Team Software in Terminal
+## Windows Users
+Download [git bash](https://gitforwindows.org/)
+
 * Make FIRST directory
   * mkdir ~/Desktop/FIRST
 * Change to the FIRST directory
