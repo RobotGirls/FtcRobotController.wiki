@@ -107,7 +107,7 @@ $ cd ~/Desktop/FIRST
 ~~~
 3. Checkout specific branches depending on your team number
 
-# For Team 25:
+For Team 25:
 ~~~
 $ cd FtcRobotController/
 $ git checkout master-25
