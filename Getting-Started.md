@@ -1,7 +1,7 @@
 
 # How to Install JDK and Android Studio
-* The Android Studio Tutorial in the link below shows you how to download Android Studio in Section 9
-  * [FTC Android Studio  Programming Training Manual](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/android-studio-tutorial.pdf)
+* Get the official Integrated Development Environment (IDE) for Android app development.
+  * [FTC Android Studio Download](hhttps://developer.android.com/studio)
 * Alternatively, watch the following video and follow the additional instructions listed below:
   * [FTC Tutorials: Android Studio Setup and Installation](https://youtu.be/uTjYo9w0TaY)
      * The Android Studio Install and Setup Guy talks too fast, so turn on closed-captioning (CC) and use the settings to change the speed to 0.75 or 0.5, so the guy talks slower
@@ -37,35 +37,13 @@
   * GitHub will send you an activation email (to the email you supplied earlier) with a ink to activate the account.  Just click the URL link in the email that you receive
   * Congratulations! You should have successfully created your GitHub account!
 
-# How to Setup Your .bashrc and .bashrc_profile
 * Make FIRST directory
   * mkdir ~/Desktop/FIRST
 * Change to the FIRST directory
   * cd ~/Desktop/FIRST
-* Download java-rnrr/software 
-  * git clone https://github.com/java-rnrr/software.git
+* Download team software
+  * git clone git@github.com:RobotGirls/FtcRobotController.git
+  * git clone git@github.com:RobotGirls/terkel.git
+  * git@github.com:RobotGirls/FTC-Team-25.git
   * If you get the following message: "xcode-select: note: no developer tools were found at '/Applications/Xcode.app', requesting install."
-  * Then either install xcode or download newer version of GIT.
-  * In System Preferences, click Security & Privacy, then click General. Click the lock and enter your password to make changes. Select App Store under the header “Allow apps downloaded from.” and select "App store and identified developers" [3 ways to install from unidentified developers on macOs sierra](https://www.cnet.com/how-to/3-ways-to-install-apps-from-unidentified-developers-on-macos-sierra/)
-* Change directory into 'software' directory
-  * cd ~/Desktop/FIRST/software
-* What is difference between .bash_profile and .bashrc
-  * When you login (type username and password) via console, either sitting at the machine, or remotely via ssh: .bash_profile is executed to configure your shell before the initial command prompt.
-  * But, if you’ve already logged into your machine and open a new terminal window (xterm) then .bashrc is executed before the window command prompt. .bashrc is also run when you start a new bash instance by typing /bin/bash in a terminal.
-  * On OS X, Terminal by default runs a login shell every time, so this is a little different to most other systems, but you can configure that in the preferences.
-* Copy .bashrc and .bash_profile files to home directory 
-  * Copy bashrc to ~/.bashrc
-    * cp bashrc ~/.bashrc
-  * Copy bash_profile to ~/.bash_profile
-    * cp bash_profile ~/.bash_profile
-  * Only .bashrc is run on non-login shells, while only .bash_profile is run on login shells.
-    * .bash_profile    
-      * When you log in .bash_profile is executed to configure your shell before the initial command prompt
-      * .bash_profile should contain things that need to be defined at login time only, like PATH and other environment variables, startup programs, etc. You just need things once, not in every shell you open. In most cases, you also need the things from .bashrc in your login shell. That's why .bash_profile sources .bashrc as well, but .bashrc doesn't usually source .bash_profile.
-    * .bashrc
-      * But, if you’ve already logged into your machine and open a new terminal window (xterm) then .bashrc is executed before the window command prompt. .bashrc is also run when you start a new bash instance by typing /bin/bash in a terminal.
-      * .bashrc should typically contain things you want to set in every shell you open, like aliases, functions, etc. These are per shell session items that are not inherited from environment.
-  * Determine your user name
-    * echo $USER
-  * Now edit the ~/.bashrc file and remove the '#' at the beginning of the 'export' line and replace REPLACE_WITH_YOUR_USER_NAME with your user name
-    * vi ~/.bashrc
+  * Then either install xcode or download newer version of Git.
