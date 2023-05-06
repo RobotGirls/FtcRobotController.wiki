@@ -31,12 +31,30 @@
   * GitHub will send you an activation email (to the email you supplied earlier) with a link to activate the account.  Just click the URL link in the email that you receive
   * Congratulations! You should have successfully created your GitHub account!
 
-# Clone Team Software in Terminal
+# How to Clone Team Software in Terminal
 ## Windows Users
-Download [git bash](https://gitforwindows.org/)
+Windows users will need to download git for windows and setup ssh keys.
+Download and install git bash [Download](https://gitforwindows.org/)
+Note: The default settings for the installation are fine and should not be changed.
+### How to Setup SSH keys
+1. Open Git Bash
+2. Paste the text below, substituting in your GitHub email address.
+~~~
+$ ssh-keygen -t ed25519 -C "your_email@example.com"
+~~~
+3. Press enter 3 times.
+4. Copy contents of `/c/Users/<username>/.ssh/id_ed25519.pub`
+5. Go to GitHub Settings->SSH and GPG Keys
+6. Click on green "New SSH Key" button and fill out using the following:
+~~~
+Title: SSH Key
+Key Type: Authentication Key
+Body: copy/paste contents of `/c/Users/<username>/.ssh/id_rsa.pub`
+~~~
 
 ## Mac Users
-Mac users can just use the terminal application
+Mac users can use the pre-installed terminal application
+
 
 Setup ssh keys
 https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent?platform=windows
