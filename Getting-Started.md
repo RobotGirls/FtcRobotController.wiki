@@ -106,6 +106,7 @@ Upon a fresh clone of the `FtcRobotController`, `terkel`, and `FTC-Team` code yo
 $ cd ~/Desktop/FIRST
 ~~~
 3. Checkout specific branches depending on your team number
+
 For Team 25:
 ~~~
 $ cd FtcRobotController/
